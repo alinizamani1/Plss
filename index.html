@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Verified - Choose Language</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; background: #1b1464; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; }
+        .card { background: white; padding: 25px; border-radius: 25px; width: 100%; max-width: 380px; box-sizing: border-box; }
+        .logo { width: 45px; margin-bottom: 10px; }
+        h2 { margin: 5px 0; font-size: 22px; color: #1c1e21; }
+        p { color: #65676b; font-size: 15px; margin-bottom: 15px; }
+        .search-box { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 10px; margin-bottom: 20px; box-sizing: border-box; background: #f5f6f7; }
+        .lang-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 25px; }
+        .lang-btn { border: 1px solid #ddd; padding: 12px; border-radius: 12px; background: white; display: flex; align-items: center; gap: 10px; font-size: 14px; cursor: pointer; }
+        .active { border: 2px solid #8e68ff; background: #f3f0ff; font-weight: bold; }
+        .confirm-btn { width: 100%; background: #8e68ff; color: white; border: none; padding: 16px; border-radius: 18px; font-size: 16px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" class="logo">
+        <h2>Choose Language</h2>
+        <p>Select your preferred language to continue.</p>
+        <input type="text" class="search-box" placeholder="Search...">
+        
+        <div class="lang-grid">
+            <div class="lang-btn active">🇺🇸 English</div>
+            <div class="lang-btn">🇮🇳 Hindi</div>
+            <div class="lang-btn">🇪🇸 Spanish</div>
+            <div class="lang-btn">🇵🇹 Portuguese</div>
+            <div class="lang-btn">🇸🇦 Arabic</div>
+            <div class="lang-btn">🇫🇷 French</div>
+            <div class="lang-btn">🇮🇳 Tamil</div>
+            <div class="lang-btn">🇻🇳 Vietnamese</div>
+            <div class="lang-btn">🇬🇭 Ghanaian (Twi)</div>
+        </div>
+
+        <button class="confirm-btn" onclick="window.location.href='max.html'">Confirm & Continue</button>
+    </div>
+</body>
+</html>
